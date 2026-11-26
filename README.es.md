@@ -45,6 +45,9 @@ Si desea contribuir con una traducción, envíe una PR (Pull Request). Tenga en 
 
 ## Descarga
 
+
+this is check for incremental scan
+
 Aunque existen varias versiones de DVWA, la única versión con soporte es la última del repositorio oficial de GitHub. Usted puede clonarlo desde el repositorio:
 
 ```
